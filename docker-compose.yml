@@ -31,3 +31,7 @@ services:
 
 volumes:
   devotional-data:
+    # Pin the real name so every deploy (Portainer stack or CLI, any project
+    # name) reuses the one volume holding the database instead of creating a
+    # new, empty "<project>_devotional-data".
+    name: devotional-data
